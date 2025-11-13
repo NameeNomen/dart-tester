@@ -9,7 +9,7 @@ Future<void> ambilProduk() async{
 
   print("Sedang mengambil data...");                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
   // bungkus dengan error handling
-  try{
+  try{                                          
      // blok perintah yang dicoba jalankan
      // jika error lempar ke catch
      var respon = await http.get(alamat);
